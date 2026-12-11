@@ -2,6 +2,8 @@
 
 Tohid Atashbar. Version v1.0, 11 December 2026. Not yet peer reviewed.
 
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25108196 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25108197 .
+
 ## What this is
 
 A paper (`paper/hidden_randomness.pdf`, with its LaTeX source `paper/hidden_randomness.tex`) and the programs
