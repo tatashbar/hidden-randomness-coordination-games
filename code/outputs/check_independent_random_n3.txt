@@ -1,0 +1,11 @@
+random n=3 N=150 seed=3
+   ('bounded', ('0',)) 27
+   ('bounded', ()) 69
+   ('log', ('1',)) 1
+   ('log', ('2',)) 3
+   bounded 96
+   impossible 50
+   log 4
+  conflicts: none
+  depth > n-1: none
+  anomalies: none

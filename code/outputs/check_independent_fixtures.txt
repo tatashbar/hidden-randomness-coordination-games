@@ -1,0 +1,14 @@
+chain2: test=log; direct bounded witness=no; betas=('1',)
+chain3: test=log; direct bounded witness=no; betas=('1', '1')
+chain4: test=log; direct bounded witness=no; betas=('1', '1', '1')
+email2: test=log; direct bounded witness=no; betas=('1',)
+strict2: test=bounded; direct bounded witness=yes; betas=()
+riskdom2: test=impossible; direct bounded witness=no
+delete3: test=bounded; direct bounded witness=yes; betas=('0',)
+delete3b: test=bounded; direct bounded witness=yes; betas=('0',)
+gate_half: test=bounded; direct bounded witness=yes; betas=('0',)
+gate_zero: test=log; direct bounded witness=no; betas=('1',)
+cycle3: test=log; direct bounded witness=no; betas=('2',)
+fractional3: test=log; direct bounded witness=no; betas=('5/3',)
+iterated3: test=log; direct bounded witness=no; betas=('1', '1')
+anomalies: none

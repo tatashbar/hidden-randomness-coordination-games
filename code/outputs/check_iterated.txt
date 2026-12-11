@@ -1,0 +1,12 @@
+A 123 (-1, 2, 2) cut scores (0, -2, 0, 0)
+B 132 (-1, 2, 1) cut scores (0, -2, -2, 0)
+C 213 (-1, -2, 2) cut scores (-4, -6, -8, -8)
+D 231 (1, -2, 2) cut scores (0, -2, -2, 0)
+E 312 (-1, 2, -2) cut scores (0, 0, -2, 0)
+F 321 (1, -2, -2) cut scores (0, 0, -2, 0)
+open A2 early ('0', '0', '1') late ('0', '0', '1')
+open E1 early ('0', '0', '0') late ('0', '0', '2/3')
+open F1 early ('0', '0', '0') late ('0', '0', '2/3')
+beta_0=1; unique optimal order law A=1/2, F=1/2
+beta_1=1; new supported forced gaps A2 and F1; no further shrink
+sharp example coefficient sequence: (1,1)

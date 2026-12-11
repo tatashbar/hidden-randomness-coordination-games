@@ -1,0 +1,10 @@
+random n=2 N=600 seed=2
+   ('bounded', ('0',)) 52
+   ('bounded', ()) 117
+   ('log', ('1',)) 11
+   bounded 169
+   impossible 420
+   log 11
+  conflicts: none
+  depth > n-1: none
+  anomalies: none

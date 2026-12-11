@@ -1,0 +1,4 @@
+M=4: TC from law=4.022055208874; printed formula=4.022055208874; diff=8.88e-16
+M=17: TC from law=6.974490274760; printed formula=6.974490274760; diff=1.24e-14
+M=64: TC from law=10.043045117221; printed formula=10.043045117221; diff=-5.90e-13
+M=256: TC from law=13.344094612631; printed formula=13.344094612639; diff=-7.54e-12

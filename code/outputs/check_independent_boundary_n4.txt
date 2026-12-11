@@ -1,0 +1,8 @@
+random n=4 N=4 seed=21
+   ('bounded', ('0',)) 3
+   ('log', ('1', '0')) 1
+   bounded 3
+   log 1
+  conflicts: none
+  depth > n-1: none
+  anomalies: none

@@ -1,0 +1,9 @@
+random n=2 N=400 seed=5
+   ('bounded', ('0',)) 218
+   ('bounded', ()) 158
+   ('log', ('1',)) 24
+   bounded 376
+   log 24
+  conflicts: none
+  depth > n-1: none
+  anomalies: none

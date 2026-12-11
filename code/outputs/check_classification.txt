@@ -1,0 +1,12 @@
+Nonpotential three-cycle: weak mean (0, 0, 0), dual max 0, closure empty.
+  All 6 orders have a negative prefix; cross-ratio product 1/8.
+  Classification: logarithmic cost.
+Gate with bonus 1/2: weak mean (0, 1/10, 1/8), dual max 0; closure adds A iff C preceded.
+  Reduced C,D mean (1/10, 1/8); all 6 full and 2 reduced orders checked.
+  Classification: bounded cost after deletion.
+Gate with bonus 0: weak mean (0, 0, 0), dual max 0; closure adds A iff C preceded.
+  Reduced C,D mean (0, 0); all 6 full and 2 reduced orders checked.
+  Classification: logarithmic cost after deletion.
+Risk-dominated two-player fixture: 2 orders; dual max -1/2.
+  Classification: infeasible when the good-state prior is sufficiently small.
+All exact finite classification certificates passed.

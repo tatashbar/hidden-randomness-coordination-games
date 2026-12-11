@@ -1,0 +1,13 @@
+random n=3 N=300 seed=12
+   ('bounded', ('0',)) 225
+   ('bounded', ()) 42
+   ('log', ('1',)) 17
+   ('log', ('2',)) 9
+   ('log', ('3/2',)) 2
+   ('log', ('4/3',)) 3
+   ('log', ('5/3',)) 2
+   bounded 267
+   log 33
+  conflicts: none
+  depth > n-1: none
+  anomalies: none

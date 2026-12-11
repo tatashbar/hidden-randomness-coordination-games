@@ -1,0 +1,33 @@
+strict2: direct witness zero-actors=(), lottery={'01': '1/2', '10': '1/2'}
+   p=2^-4: truncation |S|<=3, full bad adoption at least eq=True, steps=8, H(seed)=3.7988 bits
+   p=2^-8: truncation |S|<=21, full bad adoption at least eq=True, steps=44, H(seed)=6.1517 bits
+   p=2^-12: truncation |S|<=45, full bad adoption at least eq=True, steps=92, H(seed)=6.6183 bits
+   p=2^-16: truncation |S|<=71, full bad adoption at least eq=True, steps=144, H(seed)=6.6814 bits
+   p=2^-20: truncation |S|<=99, full bad adoption at least eq=True, steps=200, H(seed)=6.6875 bits
+delete3: direct witness zero-actors=(0,), lottery={'102': '1/2', '210': '1/2'}
+   p=2^-4: truncation |S|<=7, full bad adoption at least eq=True, steps=12, H(seed)=4.8693 bits
+   p=2^-8: truncation |S|<=27, full bad adoption at least eq=True, steps=39, H(seed)=6.3623 bits
+   p=2^-12: truncation |S|<=53, full bad adoption at least eq=True, steps=73, H(seed)=6.6537 bits
+   p=2^-16: truncation |S|<=79, full bad adoption at least eq=True, steps=108, H(seed)=6.6848 bits
+   p=2^-20: truncation |S|<=105, full bad adoption at least eq=True, steps=143, H(seed)=6.6877 bits
+delete3b: direct witness zero-actors=(0,), lottery={'120': '1/2', '210': '1/2'}
+   p=2^-4: truncation |S|<=3, full bad adoption at least eq=True, steps=9, H(seed)=3.7988 bits
+   p=2^-8: truncation |S|<=21, full bad adoption at least eq=True, steps=45, H(seed)=6.1517 bits
+   p=2^-12: truncation |S|<=45, full bad adoption at least eq=True, steps=93, H(seed)=6.6183 bits
+   p=2^-16: truncation |S|<=71, full bad adoption at least eq=True, steps=145, H(seed)=6.6814 bits
+   p=2^-20: truncation |S|<=99, full bad adoption at least eq=True, steps=201, H(seed)=6.6875 bits
+email2: weak lottery mean min 0; support {'01': '1/2', '10': '1/2'}
+   p=2^-4: K=8, full bad adoption=True, H(seed)=4.000 bits, log2(1/p)=4
+   p=2^-6: K=32, full bad adoption=True, H(seed)=6.000 bits, log2(1/p)=6
+   p=2^-8: K=128, full bad adoption=True, H(seed)=8.000 bits, log2(1/p)=8
+   geometric rho=9/10 at p=2^-4: [(5, True), (21, True), (61, True)]
+   geometric rho=9/10 at p=2^-8: [(5, False), (21, False), (61, False)]
+   geometric rho=9/10 at p=2^-12: [(5, False), (21, False), (61, False)]
+chain3: weak lottery mean min 0; support {'120': '1/2', '201': '1/2'}
+   p=2^-4: K=32, full bad adoption=True, H(seed)=6.000 bits, log2(1/p)=4
+   p=2^-6: K=128, full bad adoption=True, H(seed)=8.000 bits, log2(1/p)=6
+   p=2^-8: K=512, full bad adoption=True, H(seed)=10.000 bits, log2(1/p)=8
+   geometric rho=9/10 at p=2^-4: [(5, False), (21, False), (61, False)]
+   geometric rho=9/10 at p=2^-8: [(5, False), (21, False), (61, False)]
+   geometric rho=9/10 at p=2^-12: [(5, False), (21, False), (61, False)]
+anomalies: none
